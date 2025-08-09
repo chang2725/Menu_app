@@ -1,0 +1,53 @@
+.admin {
+    width: 100vw;
+    height: 100vh;
+    height: auto;
+    min-height: 100vh;
+    max-height: auto;
+  }
+.AppBar{
+  background: rgb(248, 248, 251) !important;
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4px );
+  border-radius: 10px;
+  color: black !important;
+}
+.Drawer {
+  background: rgb(246, 246, 249) !important;
+  color: antiquewhite;
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4px );
+  min-height: 100vh;
+  
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  overflow-y: hidden; 
+}
+.MuiDrawer-paper {
+  background: rgb(250, 250, 253) !important;
+  overflow-y: hidden;
+}
+.MuiDrawer-paper::-webkit-scrollbar {
+  display: none;
+}
+.MuiDrawer-paper {
+  scrollbar-width: none; 
+  -ms-overflow-style: none; 
+}
+.con{
+  height: 8rem;
+  background: rgba(235, 235, 250, 0.647) !important;
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4px );
+  border-radius: 10px;
+}
+.con2{
+  height: 15rem;
+  background: rgba(235, 235, 250, 0.647) !important;
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4px );
+  border-radius: 10px;
+}

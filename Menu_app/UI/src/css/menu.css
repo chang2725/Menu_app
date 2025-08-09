@@ -1,0 +1,47 @@
+.menu {
+    width: 100vw;
+    height: 100vh;
+    height: auto;
+    min-height: 100vh;
+    max-height: auto;
+  }
+.card{
+  text-align: left;
+  background: rgba(243, 243, 245, 0.25) !important;
+  box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4px );
+  border-radius: 10px;
+  border: 1px solid rgba(233, 227, 227, 0.18);
+  margin-bottom: 2rem;
+}
+.price{
+  float:right;
+}
+.addto{
+  background-color: rgb(121, 235, 121) !important;
+  border-radius: 1rem !important;
+  border: 1px solid !important;
+  box-shadow: 2px slategray !important;
+  display: block !important;
+}
+.Box{
+  width: 100%;
+  height: 3.5rem;
+  text-align: left;
+  background: rgba(243, 243, 245, 0.25) !important;
+  box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+  backdrop-filter: blur( 4px );
+  -webkit-backdrop-filter: blur( 4px );
+  border-radius: 10px;
+  border: 1px solid rgba(233, 227, 227, 0.18);
+}
+.is_veg{
+  float: right;
+}
+.logo{
+  margin: 0.5rem;
+  float: left;
+  display: inline;
+  width: 10rem;
+}

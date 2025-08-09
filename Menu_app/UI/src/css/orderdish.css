@@ -1,0 +1,46 @@
+.orderlist{
+    width: 100vw;
+    height: 100vh;
+    height: auto;
+    min-height: 100vh;
+    max-height: auto;
+}
+.TableContainer{
+    text-align: left;
+    background: rgba(243, 243, 245, 0.25) !important;
+    box-shadow: 0 8px 32px 0 rgba( 31, 38, 135, 0.37 );
+    backdrop-filter: blur( 4px );
+    -webkit-backdrop-filter: blur( 4px );
+    border-radius: 10px;
+    border: 1px solid rgba(233, 227, 227, 0.18);
+    display: block;
+}
+.billpricetd{
+    margin-left: auto;
+    margin-right: 0;
+    width: fit-content !important;
+}
+.modal-content {
+    position: absolute;
+    bottom: 0;
+    transform: translate(-50%, -50%);
+    width: 100;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translate(-50%, -40%);
+    }
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%);
+    }
+  }
+  
